@@ -1,0 +1,202 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+      <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Personal Task Manager</title>
+    </head>
+  <body>
+       <h1>Personal Task Manager</h1>
+       <nav>
+    <ul>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#Mytask">My Task</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About us</a></li>
+    </ul>
+</nav>
+    <br>
+    <h2>Profile</h2>
+    <p>Welcome To The Personal Task Manager</p>
+<br>
+<section id="dashboard">
+<h2>Dashboard Overview</h2>
+<ul>
+    <li>Total Tasks are: 4</li>
+    <li>Completed Task is: 1</li>
+    <li>Pending Task is: 1</li>
+    <li>Overdue Task is: 0</li>
+</ul>
+<h2>Task Creation Form</h2>
+<p>Enter information about a new task</p>
+<h3>Create new task</h3>
+
+<form>
+<label for="task/title">Task Title</label>
+<input type="text" id="task/title" placeholder="Enter Task Title:" name="Task Title">
+<br><br>
+<label for="description">Task Text area</label>
+<textarea id="description" name="Description" rows="4" cols="30"></textarea>
+<br><br>
+<label for="Date Input">Date Input</label>
+<input type="date" id="Date Input" placeholder="Enter Date:" name="Date">
+<br><br>
+<label for="Priority">Priority:</label>
+<select name="Priority" id="Priority">
+    <option value="Low">Low</option>
+    <option value="Medium">Medium</option>
+    <option value="High">High</option>
+</select>
+<br><br>
+<label for="Category">Category:</label>
+<select name="Category" id="Category">
+    <option value="Personal">Personal</option>
+    <option value="Education">Education</option>
+    <option value="Work">Work</option>
+    <option value="Health">Health</option>
+    <option value="Other">Other</option>
+</select>
+<br><br>
+<label for="Status">Status:</label>
+<select name="Status" id="Status">
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+</select>
+<br><br>
+<label for="Task Reminder">Task Reminder:</label>
+<input type="checkbox" id="Task Reminder" name="Task Reminder">
+<br><br>
+<label for="Submit">Submit:</label>
+<input type="submit" id="Submit">
+</form>
+<br><br>
+<section id="Mytask">
+  <h3>My Tasks</h3>
+<table border="1">
+    <thead>
+    <tr>
+        <th>Task Title</th>
+        <th>Description</th>
+        <th>Date</th>
+        <th>Priority</th>
+        <th>Category</th>
+        <th>Current status</th>
+        <th>
+            Completed</th>
+        <th><button type="button">Edit</button></th>
+        <th><button type="button">Delete</button></th>
+    </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Study HTML</td>
+            <td>Practice HTML tables</td>
+            <td>2026-12-10</td>
+            <td>High</td>
+            <td>Education</td>
+            <td>Pending</td>
+            <td>
+                <input type="checkbox" aria-label="Mark Is Completed">
+            </td>
+            <td><button type="button">Edit</button></td>
+        <td><button type="button">Delete</button></td>
+        </tr>
+        <tr>
+            <td>Complete Math Assignment</td>
+            <td>Solve differential equations</td>
+            <td>2026-12-09</td>
+            <td>Medium</td>
+            <td>Education</td>
+            <td>Completed</td>
+            <td>
+                <input type="checkbox" aria-label="Mark Is Completed">
+            </td>
+            <td><button type="button">Edit</button></td>
+        <td><button type="button">Delete</button></td>
+        </tr>
+        <tr>
+            <td>Read a Book</td>
+            <td>Read for 30 minutes</td>
+            <td>2026-12-04</td>
+            <td>Low</td>
+            <td>Personal</td>
+            <td>Completed</td>
+            <td>
+                <input type="checkbox" aria-label="Mark Is Completed">
+            </td>
+            <td><button type="button">Edit</button></td>
+        <td><button type="button">Delete</button></td>
+        </tr>
+        <tr>
+            <td>Exercise</td>
+            <td>Do daily physical activity</td>
+            <td>2026-10-15</td>
+            <td>Medium</td>
+            <td>Health</td>
+            <td>Completed</td>
+            <td>
+                <input type="checkbox" aria-label="Mark Is Completed">
+            </td>
+            <td><button type="button">Edit</button></td>
+        <td><button type="button">Delete</button></td>
+        </tr>
+         <tr>
+            <td>Finish Project</td>
+            <td>Complete project documentation</td>
+            <td>2026-11-15</td>
+            <td>Medium</td>
+            <td>Education</td>
+            <td>In Progress</td>
+            <td>
+                <input type="checkbox" aria-label="Mark Is Completed">
+            </td>
+            <td><button type="button">Edit</button></td>
+        <td><button type="button">Delete</button></td>
+        </tr>
+    </tbody>
+</table>
+</section>
+
+
+<section id="categories">
+  <h3>Task Categories</h3>
+  <ol>
+  <h4>Personal</h4>
+  <p>Daily activities and personal responsibilities</p>
+  <h4>Education</h4><p>Assignments, studying, and academic activities.</p>
+  <h4>Work</h4><p>Professional tasks and work-related responsibilities.</p>
+  <h4>Health</h4><p>Exercise, fitness, and health-related activities.</p>
+  <h4>Other</h4><p>Activities that do not belong to the categories above.</p>
+</ol>
+</section>
+<br>
+<h3>Search and Filter Tasks</h3>
+<label for="search task">Search Task:</label>
+<input type="search" id="search task" name="search task" placeholder="Search..."><br><br>
+<label for="filter the task">Filter by Category</label>
+<Select name="filter the task" id="filter the task">
+    <option value="Personal">Personal</option>
+    <option value="Education">Education</option>
+    <option value="Work">Work</option>
+    <option value="Health">Health</option>
+    <option value="Other">Other</option>
+</Select><br><br>
+<label for="filter by status">Filter by Status</label>
+<select name="filter by status" id="filter by status">
+    <option value="Low">Low</option>
+    <option value="Medium">Medium</option>
+    <option value="High">High</option>
+</select><br><br>
+<button type="submit">Submit</button>
+<br><br>
+<footer id="about">
+  <h3>About</h3>
+  <h4>Personal Task Manager</h4>
+  <p>developer : Abdereuf Seid</p>
+  <p>Copyright &copy; 2026 Personal Task Manager</p>
+Email:
+  <a href="mailto:abdereufseid@gmail.com">Abdereufseid</a>
+</footer>
+    </body>
+</html>
