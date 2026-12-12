@@ -4,30 +4,35 @@
       <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title>Personal Task Manager</title>
+      <link rel="stylesheet" href="css/style.css">
     </head>
   <body>
-       <h1>Personal Task Manager</h1>
-       <nav>
-    <ul>
+    <section id="allinone">
+       <h1 id="h1">Personal Task Manager</h1>
+       <header class="header">
+       <img src="reuf.jpg" alt="Logo" id="logo">
+       <nav class="nav"><ul>
         <li><a href="#dashboard">Dashboard</a></li>
         <li><a href="#Mytask">My Task</a></li>
         <li><a href="#categories">Categories</a></li>
         <li><a href="#about">About us</a></li>
-    </ul>
-</nav>
+    </ul></nav>
     <br>
+    <div class="profile">
     <h2>Profile</h2>
     <p>Welcome To The Personal Task Manager</p>
+    </div>
+    </header>
 <br>
 <section id="dashboard">
-<h2>Dashboard Overview</h2>
-<ul>
-    <li>Total Tasks are: 4</li>
-    <li>Completed Task is: 1</li>
-    <li>Pending Task is: 1</li>
-    <li>Overdue Task is: 0</li>
-</ul>
-<h2>Task Creation Form</h2>
+<h2 id="Dashboard">Dashboard Overview</h2>
+<div class="container">
+    <div class="box" id="box1"><b class="num">4</b><br>Total Tasks</div>
+    <div class="box" id="box2"><b class="num">1</b><br>Completed Task</div>
+    <div class="box" id="box3"><b class="num">1</b><br>Pending Task</div>
+    <div class="box" id="box4"><b class="num">0</b><br>Overdue Task</div>
+</div>
+<h2 id="task">Task Creation Form</h2>
 <p>Enter information about a new task</p>
 <h3>Create new task</h3>
 
@@ -198,5 +203,6 @@
 Email:
   <a href="mailto:abdereufseid@gmail.com">Abdereufseid</a>
 </footer>
+</section>
     </body>
 </html>

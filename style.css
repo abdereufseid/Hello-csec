@@ -1,0 +1,122 @@
+body{
+    background-color: antiquewhite;
+}
+#h1{
+    background-color: rgba(0, 0, 0, 0.421);
+    border-style: solid;
+    outline: none;
+    color: rgb(195, 255, 0);
+    font-style:inherit;
+    text-align: center;
+    border-left: none;
+    border-right: none;
+}
+#logo{
+    width: 100px;
+    height: auto;
+}
+
+.header{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+
+}
+.nav a{
+    text-decoration: none;
+    color: rgb(14, 1, 1);
+    font-weight: bold;
+}
+.nav ul{
+     list-style-type: none;
+     text-decoration: none;
+     flex-direction: column;
+     padding: 0;
+    margin: 0;
+    gap: 8px;
+}
+.nav a:hover{
+    color:purple ;
+}
+.profile{
+    font-size: 12px;
+}
+#allinone{
+    background-color: rgba(0, 0, 0, 0.421);
+    border-style: solid;
+    border-radius: 10px;
+    outline: none;
+    color: rgb(195, 255, 0);
+    font-style:inherit;
+    text-align: center;
+    padding-bottom: 50px;
+}
+#Dashboard{
+    background-color: rgba(0, 0, 0, 0.421);
+    border-style: solid;
+    outline: none;
+    color: rgb(195, 255, 0);
+    font-style:inherit;
+    text-align: center;
+    border-left: none;
+    border-right: none;
+}
+.container{
+    border-style: solid;
+    border-color: aliceblue;
+    max-width: 600px;
+    height: 100px;
+    align-content: center;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    transform: none;
+   margin: 50px auto;
+   padding: 10px;
+   border-radius: 15px;
+}
+.box{
+    color: rgb(188, 255, 4);
+    width: 80px;
+    height: 80px;
+    border-style: none;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 20px;
+}
+#box1{
+    background-color: rgb(255, 0, 0);
+}
+#box2{
+    background-color: rgb(0, 255, 110);
+}
+#box3{background-color: rgb(191, 0, 255);}
+#box4{background-color: rgb(0, 255, 60);}
+.num{
+    font-family:sans-serif;
+    font-size: 30px;
+}
+#box1:hover{
+background-color: rgb(63, 12, 12);
+}
+#box2:hover{
+    background-color:rgb(23, 126, 68) ;
+}
+#box3:hover{
+background-color:rgb(107, 16, 137);
+}
+#box4:hover{
+    background-color:rgb(85, 207, 113) ;
+}
+#task{
+     background-color: rgba(0, 0, 0, 0.421);
+    border-style: solid;
+    outline: none;
+    color: rgb(195, 255, 0);
+    font-style:inherit;
+    text-align: center;
+    border-left: none;
+    border-right: none;
+}
